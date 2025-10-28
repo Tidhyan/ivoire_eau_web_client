@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "950586331214",
+    "project_id": "gestioneau-ivoireconstruction",
+    "storage_bucket": "gestioneau-ivoireconstruction.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:950586331214:android:c33711391fb06f17cab31f",
+        "android_client_info": {
+          "package_name": "com.example.ivoire_construction_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYApAh7tGslri-YImA4VD4j5yRV5zDb40"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
